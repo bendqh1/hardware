@@ -1,5 +1,3 @@
-# HP Laser 107a – Printer Problem Summary
-
 ## Printer details
 
 * Model: HP Laser 107a
