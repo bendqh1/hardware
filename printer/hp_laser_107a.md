@@ -1,0 +1,61 @@
+# HP Laser 107a – Printer Problem Summary
+
+## Printer details
+
+* Model: HP Laser 107a
+* Product number: 4ZB77A
+* Purchase location: OfficeMate, Ekkamai, Bangkok
+* Purchase date: Approximately November 2024
+* Warranty: Valid until April 2027
+* Usage: Approximately 200–250 printed pages
+* Original box and purchase receipt: Not available
+
+## Main problem
+
+The printer does not print normally from Windows 11.
+
+Initially:
+
+* Power button blinked.
+* Printer made no noise or movement.
+* Windows reported the printer as Offline.
+
+## Troubleshooting already performed
+
+* Power disconnected for 60 seconds and restarted several times.
+* Paper removed and reloaded.
+* Paper path inspected for jams and scraps.
+* Toner cartridge removed and reinstalled.
+* Protective toner packaging removed.
+* Top cover checked and confirmed to close with a clicking sound.
+* USB cable disconnected and printer reconnected to Windows.
+* Windows printer reinstalled.
+* Print queue cleared.
+* No visible paper jam was found.
+
+## Printer diagnostic errors
+
+Internal configuration reports show:
+
+```
+C2-1410	Toner not installed
+M2-1110	Jam inside of machine
+S2-4110	Door open
+The M2-1110 error appears three times in the report.
+```
+
+## Additional observations
+
+* The printer successfully prints its internal configuration reports (two pages).
+Removing the toner cartridge causes both orange indicator lights to blink.
+Reinstalling the cartridge eventually clears the lower orange toner light.
+The upper orange warning light also clears temporarily.
+However, the diagnostic reports continue to show the three errors.
+
+## Milestone
+
+The printer prints normally from another Windows 11 Home installation.
+
+## Conclusion
+
+This is most likely a software driver issue; try to reinstall the drivers.
