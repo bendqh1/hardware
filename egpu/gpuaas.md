@@ -21,10 +21,8 @@ Assessment:
 - Your laptop's RAM is sufficient; GeForce NOW does the heavy graphical processing remotely.
 - 120 GB is insufficient for your intended usage. You could consume approximately 180–300 GB monthly through cloud gaming alone.
 
-Not recommendedMy recommendation: Look for:
+Not recommended. Look for:
 
 - Unlimited data.
-- At least 30–50 Mbps, preferably 50–100 Mbps.
+- At least 25–50 Mbps, preferably 50–100 Mbps.
 - No speed throttling or restrictive fair-use policy.
-
-Bottom line: The 280 THB deal is inexpensive, but unsuitable for your planned 4+ hours of daily GeForce NOW gaming.
