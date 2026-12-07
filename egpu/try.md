@@ -1,9 +1,31 @@
+## Try Ubuntu (regular)
+
+### Scenario A
+
+```
+sudo apt install pciutils
+sudo dmesg -w
+Connect the eGPU
+```
+
+### Scenario B
+
+```
+sudo apt install pciutils
+sudo dmesg -n 8
+sudo journalctl -kf
+Connect the eGPU
+```
+
+## Ubuntu Installation
+
 Open Ubuntu Terminal and run:
 
 ```
 sudo apt update
 sudo apt upgrade -y
 sudo apt install -y pciutils
+echo 'Check for any possible errors'
 ```
 
 Connect the eGPU and run (THIS IS THE ORDEAL):
