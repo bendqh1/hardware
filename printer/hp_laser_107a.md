@@ -57,3 +57,45 @@ The printer prints normally from another Windows 11 Home installation.
 ## Conclusion
 
 This is most likely a software driver issue; try to reinstall the drivers.
+
+## Possible solution
+
+### 1. Disconnect the printer
+- Turn off the HP Laser 107a.
+- Disconnect its USB cable from the PC.
+
+### 2. Remove the printer
+1. Open **Settings → Bluetooth & devices → Printers & scanners**.
+2. Select HP Laser 107a.
+3. Click **Remove**.
+
+### 3. Uninstall all HP printer software
+1. Press `Win + R`.
+2. Enter `printui.exe /s /t2`.
+3. Open the **Drivers** tab.
+4. Remove all HP Laser 107a / HP Laser 107 series drivers.
+5. Choose **Remove driver and driver package** if available.
+
+### 4. Clean the print spooler
+1. Press `Win + R`, enter `services.msc`.
+2. Stop **Print Spooler**.
+3. Open:
+   `C:\Windows\System32\spool\PRINTERS`
+4. Delete all files inside this folder.
+5. Restart **Print Spooler**.
+
+If it doesn't work, restart Windows, then do it.
+
+### 5. Restart Windows
+Perform a full Windows restart.
+
+### 6. Install the latest official HP driver
+- Visit [HP Official Driver Download](https://support.hp.com/drivers).
+- Search for **HP Laser 107a (4ZB77A)**.
+- Download and install the appropriate Windows 11 driver/software.
+- Follow the installer instructions. Connect the USB cable only when requested.
+
+### 7. Test
+Print a Windows test page.
+
+**Important:** Since your printer works normally with another Windows 11 installation, this clean reinstall is a sensible next step. The internal diagnostic errors do not necessarily indicate a hardware failure.
