@@ -94,8 +94,3 @@ Perform a full Windows restart.
 - Search for **HP Laser 107a (4ZB77A)**.
 - Download and install the appropriate Windows 11 driver/software.
 - Follow the installer instructions. Connect the USB cable only when requested.
-
-### 7. Test
-Print a Windows test page.
-
-**Important:** Since your printer works normally with another Windows 11 installation, this clean reinstall is a sensible next step. The internal diagnostic errors do not necessarily indicate a hardware failure.
