@@ -1,6 +1,6 @@
 ## Printer details
 
-* **Model:** HP Laser 107a (product number **4ZB77A**)
+* **Model:** HP Laser 107a **4ZB77A**
 * **Purchase location:** OfficeMate, Ekkamai, Bangkok
 * **Purchase date:** Approximately November 2024
 * **Warranty:** Valid until April 2027
