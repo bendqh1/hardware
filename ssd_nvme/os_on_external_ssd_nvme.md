@@ -10,5 +10,5 @@ Very short answer.
 
 Why not do it?
 
-* Reliability: External connections (USB/Thunderbolt) introduce another potential point of failure or disconnection.
-* Performance: Internal NVMe generally offers lower latency and more consistent performance, even if peak speeds are similar.
+* **Reliability:** External connections (USB/Thunderbolt) introduce another potential point of failure or disconnection.
+* **Performance:** Internal NVMe generally offers lower latency and more consistent performance, even if peak speeds are similar.
